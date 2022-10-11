@@ -8,3 +8,4 @@
 | US06 | Eu como diretor desejo ver a quantidade de alunos que consumiram a refeição disponibilizada naquele dia. | 0 |
 | US07 | Eu como responsável desejo ver se o aluno qual sou responsável recebeu alimentação naquele dia. | 0 |
 | US08 | Eu como secretário desejo ver quais alunos não receberam refeição naquele dia. | 0 |
+| US09 | Eu como cozinheiro desejo criar o cardápio para a semana | 0 |
