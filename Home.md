@@ -1,5 +1,5 @@
 # Alimentação no refeitório
-O Projeto é running example da alimentação no refeitório.
+O projeto "Alimentação no refeitório" tem como objetivo resolver o problema da distribuição de alimentos e do desperdício após as refeições gerais no refeitório do IFPI - Campus Angical
 
 
 # Equipe
