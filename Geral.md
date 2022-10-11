@@ -20,6 +20,7 @@ O projeto "Alimentação no refeitório" tem como objetivo resolver o problema d
 |  Responsável |  O responsável pode consultar os dados do aluno e ver se o aluno recebeu refeição |
 |  Aluno | O aluno pode registrar seus própios dados e registrar o recebimento de refeição  |
 | Secretário | O secretário pode registrar o números de alunos que não receberam refeição, e consultar os dados dos alunos | 
+| Cozinheiro | O cozinheiro pode registrar a quantidade de refeições produzidas, e ver a quantidade de alunos que podem recebê-la no dia |
 
 # Visão Casos de uso:
 ![diagrams casos de uso](https://user-images.githubusercontent.com/112479553/195066441-6b128855-7f00-4b6d-ae6a-ad615d4d3fe0.PNG)
