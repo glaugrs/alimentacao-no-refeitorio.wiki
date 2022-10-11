@@ -11,3 +11,9 @@ O projeto "Alimentação no refeitório" tem como objetivo resolver o problema d
 |  Luan |  Identificar os requisitos do sistema |   caang.2021119iinf22@aluno.ifpi.edu.br|  @Luan28 |
 |  Railton | Relatar as histórias de usuário  |   caang.2021119iinf30@aluno.ifpi.edu.br |  ------- |
 | Ana Carolina |------------| caang.2021119iinf01@aluno.ifpi.edu.br | @ |
+
+# Visão Casos de uso:
+![diagrams casos de uso](https://user-images.githubusercontent.com/112479553/195066441-6b128855-7f00-4b6d-ae6a-ad615d4d3fe0.PNG)
+
+# Classe:
+![diagrama classes](https://user-images.githubusercontent.com/112479553/195066547-95c2b5bb-b286-4e40-be59-dbeafffbfec6.png)
