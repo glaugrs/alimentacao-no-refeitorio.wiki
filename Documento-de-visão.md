@@ -30,7 +30,7 @@ O nosso projeto tem a finalidade de solucionar esse problema que afeta direta ou
 ## 2.3 Instrução de posição do produto
 | Para | o corpo docente e responsáveis |
 | ---- | ------------------------------ |
-| que | ------------------------------ |
-| o(a) | ------------------------------ |
-| que | ------------------------------ |
-| diferente do | ------------------------------ |
+| que | necessitam de controle da alimentação |
+| o(a) | projeto alimentação no refeitório é um software |
+| que | faz controle e administra a distribuição de alimentos |
+| O nosso produto | é gratuito e confiável para a função que é proposto |
