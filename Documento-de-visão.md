@@ -12,3 +12,25 @@ O software deve manter os responsáveis informados se os alunos receberam a quan
 
 ## 1.3 Visão Geral
 Este documento descreve as características do software e específica o problema que estimulou a criação do mesmo, sendo dividido da seguinte forma: primeiro será apresentado o problema em questão, depois serão descritas as características do produto e por último os requisitos do mesmo.
+
+# 2. Posição
+
+## 2.1 Oportunidade de Negócios
+O problema de distribuição de alimentos no refeitório é um fator crucial que dificulta a vida acadêmica de todos os alunos do Campus Angical.
+
+O nosso projeto tem a finalidade de solucionar esse problema que afeta direta ou indiretamente os alunos do IFPI - Campus Angical.
+
+## 2.2 Instrução do problema
+| O problema seria | Questão sobre alimentação escolar |
+|------------------|-----------------------------------|
+| que afeta | professores, alunos, secretários, cozinheiros |
+| cujo impacto é | evasão escolar, insegurança alimentar |
+| e uma boa solução seria | Um controle sobre a distribuição de alimentos no Campus |
+
+## 2.3 Instrução de posição do produto
+| Para | o corpo docente e responsáveis |
+| ---- | ------------------------------ |
+| que | ------------------------------ |
+| o(a) | ------------------------------ |
+| que | ------------------------------ |
+| diferente do | ------------------------------ |
